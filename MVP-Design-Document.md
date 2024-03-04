@@ -1,0 +1,16 @@
+## API Endpoints
+### Shop
+* `GetShopInventory()` - [Inventory Design]()
+* `PurchaseProduct(List<int> productIds, int playerId, decimal payment)`
+
+### User Inventory
+These calls will include reference to authenticated user (token?)
+* `GetUserInventory()`
+* `OpenProduct(productId, int numberToOpen)`
+
+### Account
+We may be able to use some existing authentication framework for these
+* `CreateAccount()`
+* `DeleteAccount()`
+* `LogIn()`
+* `LogOut()`
