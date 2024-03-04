@@ -1,6 +1,6 @@
 ## API Endpoints
 ### Shop
-* `GetShopInventory()` - [see Inventory Design](/Inventory-Design)
+* `GetShopInventory()` - [see Inventory Design](./Inventory-Design)
 * `PurchaseProduct(List<int> productIds, int playerId, decimal payment)`
 
 ### User Inventory
