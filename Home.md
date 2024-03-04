@@ -1,1 +1,1 @@
-Welcome to the CardShop wiki!
+Check out the wiki pages in the table of contents! ------->
